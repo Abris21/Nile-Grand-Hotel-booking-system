@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "name": "Deluxe Room",
+    "price": 180,
+    "img": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=800",
+    "availability": true,
+    "description": "Exquisite comfort meets classical design. Featuring panoramic city views, high-end linens, and a marble bath, the Deluxe Room is an elegant sanctuary in the heart of Addis Ababa.",
+    "amenities": ["King Bed", "City View", "Free Wi-Fi", "Espresso Machine", "24/7 Room Service", "Marble Bathroom"]
+  },
+  {
+    "id": "2",
+    "name": "Executive Suite",
+    "price": 320,
+    "img": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=800",
+    "availability": true,
+    "description": "Designed for discerning travelers, our Executive Suite offers a spacious separate living room, writing desk, premium mini-bar, and priority access to the executive lounge.",
+    "amenities": ["Separate Living Room", "Executive Lounge Access", "Panoramic Balcony", "Smart TV", "Airport Transfer", "Soaking Tub"]
+  },
+  {
+    "id": "3",
+    "name": "Presidential Suite",
+    "price": 650,
+    "img": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=800",
+    "availability": true,
+    "description": "Experience peak luxury. The Presidential Suite offers sweeping vistas of the skyline, custom artwork, a private dining room, full-size jacuzzi, and unparalleled VIP hospitality.",
+    "amenities": ["Panoramic Jacuzzi", "Private Dining Room", "Dedicated Workspace", "Walk-in Closet", "VIP Butler Service", "Complimentary Champagne"]
+  },
+  {
+    "id": "4",
+    "name": "Nile Royal Suite",
+    "price": 1200,
+    "img": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=800",
+    "availability": true,
+    "description": "The crown jewel of Nile Grand Hotel. A magnificent multi-room sanctuary featuring a private plunge pool, master kitchen, state-of-the-art security, and a 24-hour personal butler.",
+    "amenities": ["Private Plunge Pool", "24-Hour Personal Butler", "Master Kitchen", "Private Spa Treatment Area", "Bulletproof Glass Options", "Chauffeur Service"]
+  }
+]
